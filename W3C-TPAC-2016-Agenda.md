@@ -14,6 +14,7 @@ The goals at the TPAC face to face are:
 ### Wednesday 21 September - Micropayments Breakout Session
 
 We're planning to host a breakout on Wednesday to discuss micropayments. This is a topic we explored in the past and are revisiting as it is one that fits well with the W3C scope of work. It also doevtails nicely with our efforts to connect the various crypto-currencies via ILP as these systems are the best suited to making micropayments.
+
 https://www.w3.org/wiki/TPAC2016/SessionIdeas#Micro-payments_-_A_new_business_model_for_a_Web_without_Ads_and_tracking
 
 ### Thursday 22 September - ILP CG Session
