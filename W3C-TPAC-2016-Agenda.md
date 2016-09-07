@@ -28,7 +28,7 @@ Following the session there will may be opportunities to break out and discuss s
 
 https://www.w3.org/Payments/IG/wiki/Main_Page/FTF_Sep2016
 
-Time: 8:30 - 10:30 - Agenda TBD (possible follow on from Wed breakout)   
+Time: 16:00 - 17:00 - Agenda TBD (possible follow on from Wed breakout)   
 Venue: Room 5B
 
 Some of the IG will have to leave their session to attend the AC meeting. At this time the ILP CG is invited to join as participants and provide an update on ILP to the IG but also discuss the roadmap for ILP at W3C.
